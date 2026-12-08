@@ -14,7 +14,7 @@ Học phần \*\*An toàn và Bảo mật Thông tin\*\* – Triển khai bằng
 
 \- \*\*Lớp:\*\* 11-TMĐT
 
-\- \*\*Link Video Demo YouTube:\*\* 
+\- \*\*Link Video Demo YouTube:\*\* https://youtu.be/mpV_LuiMJ8E
 
 
 
